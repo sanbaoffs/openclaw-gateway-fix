@@ -1,0 +1,49 @@
+# 备份文件（脚本自动生成的备份）
+*.bak
+
+# OpenClaw 用户配置文件（包含 token，切勿泄露）
+openclaw.json
+
+# Windows 系统临时文件
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.tmp
+
+# PowerShell 会话历史与模块缓存
+*.ps1.bak
+*.ps1.cache
+*.psd1.cache
+*.psm1.cache
+*.clixml
+*.pssession
+PS-Az.*
+
+# 日志文件（用户本地的网关日志）
+*.log
+/tmp/
+\tmp\
+
+# Node.js / npm 相关
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 其他可能产生的临时文件
+*.user
+*.userosscache
+*.sln.docstates
